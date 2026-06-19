@@ -25,4 +25,5 @@ header{
 .item{
     border-radius: 5%;
     background-color: grey;
+    cursor: pointer;
 }
